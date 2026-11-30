@@ -931,7 +931,31 @@ const PRODUCTS = [
       images: ["images/Multicoloured Ribbon Rose Bouquet.jpeg"],
       brand: "CraftedByAkash",
       tags: ["white roses", "pink roses", "ribbon", "bouquet", "flowers", "gift"],
-   }
+   },
+  {
+    name: "Crochet Mini Rose Bouquet",
+    category: "Bouquets",
+    description: "A miniature handmade crochet rose bouquet wrapped in yellow paper and finished with a red bow.",
+    images: ["images/Crochet Mini Rose Bouquet.jpeg"],
+    brand: "CraftedByAkash",
+    tags: ["crochet", "mini rose", "bouquet", "flowers", "gift"],
+  },
+  {
+    name: "Love Form Heart Bouquet",
+    category: "Bouquets",
+    description: "A heart-shaped bouquet of red flowers, wrapped in black and gold paper and tied with a ribbon.",
+    images: ["images/Love Form Heart Bouquet.jpeg"],
+    brand: "CraftedByAkash",
+    tags: ["heart", "red flowers", "bouquet", "romantic", "gift"],
+  },
+  {
+    name: "Mini Snacks Bouquet",
+    category: "Bouquets",
+    description: "A cheerful bouquet filled with mini snacks and chocolates, wrapped and tied with a red bow.",
+    images: ["images/Mini Snacks Bouquet.jpeg"],
+    brand: "CraftedByAkash",
+    tags: ["snacks", "chocolate", "mini", "bouquet", "gift"],
+  },
 ];
 
 /* =====================================================================
